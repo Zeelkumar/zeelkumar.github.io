@@ -1,0 +1,613 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Zeelkumar Patel's Data Analytics, Business Intelligence and Data Engineering portfolio.">
+<title>Zeelkumar Patel | Data Analytics Portfolio</title>
+
+<style>
+:root {
+    --background: #f8fafc;
+    --surface: #ffffff;
+    --text: #142238;
+    --muted: #64748b;
+    --accent: #2563eb;
+    --border: #e2e8f0;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 28px;
+}
+
+header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+nav {
+    min-height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--text);
+    font-weight: 750;
+    font-size: 22px;
+    letter-spacing: -1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.hero {
+    padding: 90px 0;
+    background: linear-gradient(135deg, #0f172a, #183657);
+    color: white;
+}
+
+.hero .container { max-width: 1150px; }
+
+.location {
+    color: #bfdbfe;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+h1 {
+    font-size: clamp(38px, 6vw, 72px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    color: #93c5fd;
+    font-size: clamp(19px, 3vw, 27px);
+    font-weight: 500;
+    margin: 0 0 20px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    max-width: 690px;
+    font-size: 17px;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 20px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.primary {
+    background: var(--accent);
+    color: white;
+}
+
+.secondary {
+    border-color: #64748b;
+    color: white;
+}
+
+.button:hover {
+    opacity: .9;
+    text-decoration: none;
+}
+
+section { padding: 65px 0; }
+
+.section-title {
+    font-size: 30px;
+    letter-spacing: -1px;
+    margin: 0 0 25px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.project {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 3px 16px #0f172a08;
+}
+
+.project img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    background: #edf2f7;
+    border-bottom: 1px solid var(--border);
+}
+
+.project-content {
+    padding: 23px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.category {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .65px;
+}
+
+.project h3 {
+    font-size: 21px;
+    line-height: 1.35;
+    margin: 10px 0;
+}
+
+.project p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.metric {
+    border-left: 3px solid var(--accent);
+    padding-left: 12px;
+    margin: 10px 0 16px;
+}
+
+.metric strong {
+    display: block;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.metric span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 10px 0 22px;
+}
+
+.tag {
+    background: #eff6ff;
+    color: #1e40af;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 9px;
+    border-radius: 5px;
+}
+
+.project-links {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: auto;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.skill-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.skill-card h3 {
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+.skill-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.alternate { background: #eef2f7; }
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+}
+
+.about-grid p { color: var(--muted); }
+
+.education {
+    border-left: 2px solid #93c5fd;
+    padding-left: 20px;
+    margin-bottom: 24px;
+}
+
+.education h3 {
+    font-size: 17px;
+    margin: 0;
+}
+
+.education p { margin: 5px 0; }
+
+.contact {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+.contact p { color: #cbd5e1; }
+
+.contact .buttons { justify-content: center; }
+
+footer {
+    padding: 22px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+a:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+    .projects { grid-template-columns: repeat(2, 1fr); }
+    .skills-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .container { padding: 0 18px; }
+    nav { padding: 16px 0; align-items: flex-start; }
+    .nav-links { gap: 12px; }
+    .hero { padding: 60px 0; }
+    .projects, .skills-grid, .about-grid {
+        grid-template-columns: 1fr;
+    }
+    section { padding: 45px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav class="container">
+        <a class="logo" href="#">Zeel Patel.</a>
+        <div class="nav-links">
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="container">
+        <span class="location">Toronto, Ontario, Canada</span>
+
+        <h1>Zeelkumar Patel</h1>
+
+        <h2>Data Analytics &amp; Business Intelligence</h2>
+
+        <p>
+            Computer Engineering graduate with a master's-level background
+            in Data Analytics. I build interactive dashboards, automated
+            data pipelines and predictive analytical solutions using SQL,
+            Python and business intelligence tools.
+        </p>
+
+        <div class="buttons">
+            <a class="button primary" href="#projects">Explore My Projects</a>
+            <a class="button secondary"
+               href="https://www.linkedin.com/in/zeelkumar-patel-zp11113138/">
+                LinkedIn
+            </a>
+            <a class="button secondary" href="https://github.com/Zeelkumar">
+                GitHub
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="projects">
+
+            <article class="project">
+                <img loading="lazy"
+                     src="https://raw.githubusercontent.com/Zeelkumar/digital-commerce-analytics-platform/main/assets/commerce/sales.webp"
+                     alt="Digital Commerce Power BI sales dashboard">
+
+                <div class="project-content">
+                    <span class="category">Business Intelligence</span>
+
+                    <h3>Digital Commerce Analytics Platform</h3>
+
+                    <div class="metric">
+                        <strong>4.29M</strong>
+                        <span>GA4 events analyzed</span>
+                    </div>
+
+                    <p>
+                        End-to-end e-commerce analytics covering customer
+                        behavior, conversion funnels, revenue reconciliation
+                        and retention using a historical GA4 dataset.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">BigQuery</span>
+                        <span class="tag">Power BI</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">DAX</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://zeelkumar.github.io/digital-commerce-analytics-platform/">
+                            Live Dashboard
+                        </a>
+                        <a href="https://github.com/Zeelkumar/digital-commerce-analytics-platform">
+                            View Repository
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project">
+                <img loading="lazy"
+                     src="https://raw.githubusercontent.com/Zeelkumar/canadian-financial-intelligence-platform/main/assets/executive-overview.png"
+                     alt="Canadian financial indicators and executive dashboard">
+
+                <div class="project-content">
+                    <span class="category">Data Engineering</span>
+
+                    <h3>Canadian Financial Intelligence Platform</h3>
+
+                    <div class="metric">
+                        <strong>12,513</strong>
+                        <span>Validated historical observations</span>
+                    </div>
+
+                    <p>
+                        Automated financial data pipeline integrating official
+                        Bank of Canada data with PostgreSQL, analytical SQL
+                        views and interactive financial dashboards.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">ETL</span>
+                        <span class="tag">Streamlit</span>
+                        <span class="tag">GitHub Actions</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://zeelkumar-financial-intelligence.streamlit.app/">
+                            Live Dashboard
+                        </a>
+                        <a href="https://github.com/Zeelkumar/canadian-financial-intelligence-platform">
+                            View Repository
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project">
+                <img loading="lazy"
+                     src="https://raw.githubusercontent.com/Zeelkumar/credit-card-default-risk-analysis/main/images/model-performance.png"
+                     alt="Credit risk machine learning model comparison dashboard">
+
+                <div class="project-content">
+                    <span class="category">Predictive Analytics</span>
+
+                    <h3>Credit Card Default Risk Analysis</h3>
+
+                    <div class="metric">
+                        <strong>30,000</strong>
+                        <span>Customer records analyzed</span>
+                    </div>
+
+                    <p>
+                        Collaborative master's capstone evaluating machine
+                        learning models, explainable AI and hypothetical
+                        business costs for credit risk analysis.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">XGBoost</span>
+                        <span class="tag">SHAP</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">Streamlit</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://zeelkumar-credit-risk-analysis.streamlit.app/">
+                            Live Dashboard
+                        </a>
+                        <a href="https://github.com/Zeelkumar/credit-card-default-risk-analysis">
+                            View Repository
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="alternate">
+    <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Programming &amp; Analytics</h3>
+                <p>Python, SQL, pandas, NumPy</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Business Intelligence</h3>
+                <p>Power BI, Tableau, Excel, DAX</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Databases &amp; Cloud</h3>
+                <p>PostgreSQL, BigQuery, SQLite, Supabase</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Data Engineering</h3>
+                <p>ETL, REST APIs, Data Modeling, Data Validation</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Machine Learning</h3>
+                <p>Scikit-learn, XGBoost, SHAP, Predictive Analytics</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Development &amp; Visualization</h3>
+                <p>Git, GitHub Actions, Docker, Streamlit, Plotly</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container about-grid">
+
+        <div>
+            <h2 class="section-title">About Me</h2>
+
+            <p>
+                My background in Computer Engineering and Data Analytics
+                combines technical problem-solving with business analysis.
+                I am interested in understanding complex datasets,
+                building reliable analytical workflows and presenting
+                findings through clear visualizations.
+            </p>
+
+            <p>
+                I am currently exploring opportunities in data analytics,
+                business intelligence, reporting and entry-level data engineering.
+            </p>
+        </div>
+
+        <div>
+            <h2 class="section-title">Education</h2>
+
+            <div class="education">
+                <h3>Master of Data Analytics</h3>
+                <p>University of Niagara Falls Canada</p>
+            </div>
+
+            <div class="education">
+                <h3>Bachelor of Engineering</h3>
+                <p>Computer Engineering</p>
+                <p>CVM University, India</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="container">
+
+        <h2 class="section-title">Get in Touch</h2>
+
+        <p>
+            Open to full-time Data Analytics and Business Intelligence
+            opportunities in Canada.
+        </p>
+
+        <div class="buttons">
+            <a class="button primary" href="mailto:zeelpatel1980@gmail.com">
+                Email Me
+            </a>
+
+            <a class="button secondary"
+               href="https://www.linkedin.com/in/zeelkumar-patel-zp11113138/">
+                Connect on LinkedIn
+            </a>
+
+            <a class="button secondary" href="https://github.com/Zeelkumar">
+                GitHub Profile
+            </a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    &copy; 2026 Zeelkumar Patel
+</footer>
+
+</body>
+</html>
